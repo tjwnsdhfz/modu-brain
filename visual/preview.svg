@@ -2,7 +2,7 @@
   <title id="title">민지의 발언으로 바뀐 개인정보 안내 위치</title>
   <desc id="desc">사전에 구조화한 합성 회의. 이전 결정에는 인용이 없고 다음 결정은 민지 발언 26번째부터 52번째 글자다. 표현을 바꾼 직접 입력 결정은 유사도 기준 아래로 갈라진다.</desc>
   <style>
-    text{font-family:"KoPub World Dotum","Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;fill:#31302e;font-size:20px}
+    text{font-family:Pretendard,sans-serif;fill:#31302e;font-size:20px}
     .title{font-size:32px;font-weight:700;fill:#000}
     .bold{font-size:22px;font-weight:700}
     .blue{fill:#005bab;font-weight:700}

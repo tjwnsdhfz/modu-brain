@@ -5,7 +5,7 @@
   --border: #e6e6e6; --line: #d8d6d3;
   --blue: #0075de; --link: #005bab; --ring: rgba(0,117,222,.28);
   --success: #1f7a3f; --warning: #8a5a00; --tint: #fff8ee; --danger: #b00020;
-  font: 16px/1.55 "KoPub World Dotum","Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;
+  font: 16px/1.55 Pretendard,sans-serif;
   color: var(--body); background: var(--page);
   overflow-wrap: anywhere; word-break: keep-all;
 }
