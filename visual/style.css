@@ -31,7 +31,7 @@ a { display: inline-flex; align-items: center; color: var(--link); text-underlin
 .bar strong { color: var(--link); }
 #reset,.speech-head button { margin-left: auto; }
 .actions { margin: 16px 0; }
-.primary { background: var(--blue); color: var(--surface); border-color: var(--blue); }
+.primary { background: #1452cc; color: white; border-color: #1452cc; }
 #error { color: var(--danger); }
 .report { margin-bottom: 16px; }
 #counts { font-weight: 700; font-size: 1.15rem; gap: 4px 24px; font-variant-numeric: tabular-nums; }
