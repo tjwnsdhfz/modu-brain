@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' file:; style-src 'self' file:; img-src 'self'; base-uri 'none'; form-action 'none'; font-src 'self' file:">
+  <title>발언과 결정의 변화 · 모두의 뇌</title>
+  <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="pretendard.css">
+</head>
+<body>
+<a class="skip" href="#lab">비교로 건너뛰기</a>
+<header>
+  <div class="bar">
+    <strong>모두의 뇌</strong><span>캠퍼스 공모전 서비스 기획</span>
+    <button id="reset" type="button">초기화</button>
+  </div>
+  <h1>어떤 발언이 결정을 바꿨나요?</h1>
+  <p>두 회의 모두 합성 대화입니다. 의견·결정·질문은 사람이 미리 구조화했으며 AI가 실시간으로 추출하지 않습니다.</p>
+</header>
+<main id="lab" tabindex="-1">
+  <div class="actions">
+    <button id="toggle" class="primary" type="button">민지 발언 제외</button>
+    <button id="alternate" type="button">반례 · 같은 뜻, 다른 표현</button>
+    <a href="#sources">원문과 문장 편집</a>
+  </div>
+  <div id="error" role="alert">화면을 열 수 없으면 같은 폴더에 logic.js와 app.js가 있는지 확인하고 다시 열어 주세요.</div>
+  <div class="report" aria-live="polite" aria-atomic="true">
+    <div id="counts" tabindex="-1"></div>
+    <p id="outcome"></p>
+  </div>
+  <div class="workspace">
+    <section id="sources" aria-labelledby="source-title">
+      <h2 id="source-title">대화 원문</h2>
+      <p>다음 회의 · 발언을 빼거나 문장을 눌러 연결을 확인하세요.</p>
+      <div id="lines"></div>
+      <h3>이전 회의 · 전체 기록</h3>
+      <p>분석에 인용이 있는 두 문장만 선택할 수 있습니다.</p>
+      <div id="original"></div>
+    </section>
+    <section id="graph" aria-labelledby="graph-title">
+      <h2 id="graph-title">의견과 결정의 변화</h2>
+      <p>바깥쪽 선은 회의 주제 ‘캠퍼스 공모전 서비스 기획’과 각 항목을 잇습니다.</p>
+      <p>노드와 선을 누르면 근거가 열립니다. ‘해결’은 이전 분석에만 있다는 뜻입니다.</p>
+      <div id="diagram"></div>
+      <section class="review">
+        <h3>상충 후보 <span id="conflict-count"></span></h3>
+        <p>문자열 규칙이 찾은 확인 대상입니다. 실제 모순인지는 원문과 맥락을 확인하세요.</p>
+        <div id="conflicts"></div>
+      </section>
+      <a href="#sources">원문과 문장 편집으로 이동</a>
+    </section>
+  </div>
+  <footer>
+    <h2>비교 기준</h2>
+    <p>결정은 다음 회의 순서대로 이전 결정을 한 번씩만 연결합니다. 같은 ID → 정규화한 문장 일치 → 두 글자 묶음 유사도 0.64 이상 순입니다. 연결 뒤 문장·이유·상태 중 하나라도 달라지면 변경입니다.</p>
+    <p>의견은 이름, 질문은 질문 문장으로 짝을 찾습니다. 위 집계는 결정만 셉니다. 연결은 분석 항목의 대응을 보여주며 실제 인과관계를 입증하지 않습니다.</p>
+    <p>인용은 해당 기록에서 정확히 한 번 일치할 때만 표시합니다. 위치는 각 원문의 첫 글자를 1로 세며 공백과 줄바꿈도 포함합니다.</p>
+    <a href="#lab">비교 처음으로</a>
+  </footer>
+</main>
+<script src="logic.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
